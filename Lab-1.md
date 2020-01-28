@@ -1,4 +1,5 @@
 # Lab 1
+Objective: install and set up all tools and software required for the class. 
 
 ## GitHub desktop and Gitshell
 I created a github account.
