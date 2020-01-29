@@ -2,8 +2,8 @@
 Objective: install and set up all tools and software required for the class. 
 
 ## GitHub desktop and Gitshell
-I created a github account.
-<kbd><img alt="Github Account" src="https://github.com/tanyaanisimova/5551-Adv-Soft-Eng/blob/master/lab1/documentation/github.png"/></kbd> 
+I created a github account and installed GitHub desktop.
+<kbd><img alt="Github Account" src="https://github.com/tanyaanisimova/5551-Adv-Soft-Eng/blob/master/lab1/documentation/github-desktop.png"/></kbd> 
 <br><br>
 I installed git on my computer. <br>
 <kbd><img alt="Git Shell" src="https://github.com/tanyaanisimova/5551-Adv-Soft-Eng/blob/master/lab1/documentation/gitshell.png"/></kbd>
